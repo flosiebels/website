@@ -1,9 +1,7 @@
 {
   "name": "website",
   "compatibility_date": "2026-12-24",
-  // The only address of the site. Cloudflare sets up its DNS and HTTPS.
   "routes": [{ "pattern": "siebels.com", "custom_domain": true }],
-  // No test addresses on workers.dev.
   "workers_dev": false,
   "preview_urls": false,
   "assets": {
