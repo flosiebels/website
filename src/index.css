@@ -1,10 +1,16 @@
-@import '@fontsource-variable/nunito';
+@font-face {
+  font-family: 'Nunito Variable';
+  font-style: normal;
+  font-display: block;
+  font-weight: 200 1000;
+  src: url('@fontsource-variable/nunito/files/nunito-latin-wght-normal.woff2') format('woff2');
+}
 
 body {
+  font-family: 'Nunito Variable', sans-serif;
   background-color: black;
   margin: 0;
   color: white;
-  font-family: 'Nunito Variable', sans-serif;
 }
 
 .smiley {
